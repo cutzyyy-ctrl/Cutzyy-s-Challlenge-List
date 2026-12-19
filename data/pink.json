@@ -4,8 +4,21 @@
     "author": "Cutz",
     "creators": ["Cutz"],
     "verifier": "Cutz",
-    "verification": "https://youtu.be/aVkQMCDlM60",
+    "verification": "https://youtu.be",
     "percentToQualify": 100,
     "password": "Free to copy",
-    "records": []
+    "records": [
+        {
+            "user": "Yriz",
+            "link": "https://www.youtube.com/watch?v=s5Sh5eil9Q4",
+            "percent": 100,
+            "hz": 480
+        },
+        {
+            "user": "Null",
+            "link": "https://www.youtube.com/watch?v=DCacq_fmui8",
+            "percent": 100,
+            "hz": 480
+        }
+    ]
 }
