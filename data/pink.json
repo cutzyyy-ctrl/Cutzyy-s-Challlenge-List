@@ -4,21 +4,33 @@
     "author": "Cutz",
     "creators": ["Cutz"],
     "verifier": "Cutz",
-    "verification": "https://www.youtube.com/watch?v=aVkQMCDlM60",
+    "verification": "https://youtube.com",
     "percentToQualify": 100,
     "password": "Free to copy",
     "records": [
         {
             "user": "Yriz",
-            "link": "https://www.youtube.com/watch?v=s5Sh5eil9Q4",
+            "link": "https://youtube.com",
             "percent": 100,
             "hz": 480
         },
         {
             "user": "Null",
-            "link": "https://www.youtube.com/watch?v=DCacq_fmui8",
+            "link": "https://youtube.com",
             "percent": 100,
             "hz": 480
+        },
+        {
+            "user": "smartyhead",
+            "link": "https://medal.tv",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Lukethesomeone",
+            "link": "https://youtube.com",
+            "percent": 100,
+            "hz": 120
         }
     ]
 }
