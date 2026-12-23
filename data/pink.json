@@ -31,6 +31,12 @@
             "link": "https://youtube.com",
             "percent": 100,
             "hz": 120
+        },
+         {
+            "user": "xbox360controller",
+            "link": "https://www.youtube.com/watch?v=ut-BKgOFdZc",
+            "percent": 100,
+            "hz": 144
         }
     ]
 }
